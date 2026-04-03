@@ -1,0 +1,124 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #003366;
+    padding-top: 70px; /* Padding to prevent content hiding behind fixed navbar */
+}
+
+/* Navbar */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0077cc;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    color: white;
+    background: rgba(0,0,0,0.4);
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.overlay h1 {
+    font-size: 40px;
+}
+
+.overlay p {
+    font-size: 18px;
+}
+
+/* Sections */
+.facilities {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f0f4f8;
+}
+
+.facilities h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.facility-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
